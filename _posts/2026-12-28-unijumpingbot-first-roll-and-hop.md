@@ -3,6 +3,7 @@ layout: blog_post
 title: "UniJumpingBot, Part 1 — A Unicycle That Hops"
 categories: robotics mechanism control simulation
 date: 2026-12-28
+math: true
 ---
 
 Could a robot balance on a single driven wheel on flat ground, then use that same wheel assembly as a foot for a jump? The long-term goal is to roll between obstacles and hop when a step interrupts the route. I started with two smaller experiments on level ground. One model balances and drives forward and backward. The other starts on a planted foot and makes a vertical hop.
@@ -30,11 +31,18 @@ Balancing and accelerating use the same motor. If the chassis tips forward at a 
 
 I used **cascaded feedback**. The outer loop turns speed error into a bounded pitch target. The inner proportional–derivative (PD) loop turns pitch error into motor torque and uses the measured pitch rate to damp the motion.
 
-```text
-target pitch = clamp(K_speed × (target speed − estimated speed))
-drive torque = K_pitch × (target pitch − estimated pitch)
-               − K_damping × measured pitch rate
-```
+$$
+\begin{aligned}
+e_v &= v_{\mathrm{target}} - v_{\mathrm{est}} \\
+\theta_{\mathrm{target}}
+  &= \operatorname{clamp}(K_v e_v,\ \pm\theta_{\max}) \\
+\tau_{\mathrm{drive}}
+  &= K_p(\theta_{\mathrm{target}} - \theta_{\mathrm{est}})
+     - K_d \omega_{\mathrm{pitch}}
+\end{aligned}
+$$
+
+Here $$e_v$$ is the speed error, $$\theta_{\max}$$ is the pitch limit, and $$\omega_{\mathrm{pitch}}$$ is the measured pitch rate. The gains $$K_v$$, $$K_p$$, and $$K_d$$ set the response to speed error, pitch error, and pitch rate, respectively.
 
 Using the gyro rate for the damping term also means a change in target pitch produces no sudden jump through that term. I ramp the speed request before it enters the outer loop, which gives the balance loop a more gradual change to follow.
 
