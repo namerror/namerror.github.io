@@ -1,11 +1,13 @@
 ---
 layout: blog_post
-title: "UniJumpingBot — A Unicycle That Hops"
+title: "UniJumpingBot, Part 1 — A Unicycle That Hops"
 categories: robotics mechanism control simulation
 date: 2026-12-28
 ---
 
 Could a robot balance on a single driven wheel on flat ground, then use that same wheel assembly as a foot for a jump? The long-term goal is to roll between obstacles and hop when a step interrupts the route. I started with two smaller experiments on level ground. One model balances and drives forward and backward. The other starts on a planted foot and makes a vertical hop.
+
+**Part 1** · [Part 2]({% post_url 2026-12-30-unijumpingbot-crowned-wheel-and-forward-drift %})
 
 Building both models changed how I think about control. For rolling, I had to work backward from the motion I wanted to the torque a motor could apply and the signals the robot could measure. For jumping, I had to work out how much of that job the spring, stop, and damper could do on their own.
 
@@ -79,3 +81,7 @@ Watching the centered model leave the floor and land showed me the sequence I wa
 ## What I want to learn next
 
 The next challenge is the handoff between these two behaviors. Before releasing the spring, the robot needs a planted foot and a stable launch pose. After landing, it needs to return to a pose the rolling controller can recover from. Clearing a step will also take forward motion and room for the plate and chassis to pass the edge. The two experiments give me a way to think about that handoff in terms of what the mechanism can do, what the sensors can tell me, and when the balance controller can take over.
+
+---
+
+**Part 1** · [Part 2]({% post_url 2026-12-30-unijumpingbot-crowned-wheel-and-forward-drift %})
