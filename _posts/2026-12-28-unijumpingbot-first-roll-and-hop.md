@@ -8,7 +8,7 @@ math: true
 
 Could a robot balance on a single driven wheel on flat ground, then use that same wheel assembly as a foot for a jump? The long-term goal is to roll between obstacles and hop when a step interrupts the route. I started with two smaller experiments on level ground. One model balances and drives forward and backward. The other starts on a planted foot and makes a vertical hop.
 
-**Part 1** · [Part 2]({% post_url 2026-12-30-unijumpingbot-crowned-wheel-and-forward-drift %})
+**Part 1** · [Part 2]({% post_url 2026-12-30-unijumpingbot-crowned-wheel-and-forward-drift %}) · [Part 3]({% post_url 2027-01-01-unijumpingbot-tighter-steering %}) · [Part 4]({% post_url 2027-01-01-unijumpingbot-waypoint-navigation %})
 
 Building both models changed how I think about control. For rolling, I had to work backward from the motion I wanted to the torque a motor could apply and the signals the robot could measure. For jumping, I had to work out how much of that job the spring, stop, and damper could do on their own.
 
@@ -92,4 +92,4 @@ The next challenge is the handoff between these two behaviors. Before releasing 
 
 ---
 
-**Part 1** · [Part 2]({% post_url 2026-12-30-unijumpingbot-crowned-wheel-and-forward-drift %})
+**Part 1** · [Part 2]({% post_url 2026-12-30-unijumpingbot-crowned-wheel-and-forward-drift %}) · [Part 3]({% post_url 2027-01-01-unijumpingbot-tighter-steering %}) · [Part 4]({% post_url 2027-01-01-unijumpingbot-waypoint-navigation %})

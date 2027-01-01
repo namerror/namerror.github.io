@@ -8,7 +8,7 @@ math: true
 
 I replaced UniJumpingBot’s two spaced treads with one rounded tire so I could eventually steer by leaning. Once I had the new rolling model balancing in MuJoCo, I found a smaller problem. With the speed command at zero, the robot would stay upright and keep creeping forward. Its balance controller was catching the lean, but the speed controller needed that creep to hold the angle where the robot could balance.
 
-[Part 1]({% post_url 2026-12-28-unijumpingbot-first-roll-and-hop %}) · **Part 2**
+[Part 1]({% post_url 2026-12-28-unijumpingbot-first-roll-and-hop %}) · **Part 2** · [Part 3]({% post_url 2027-01-01-unijumpingbot-tighter-steering %}) · [Part 4]({% post_url 2027-01-01-unijumpingbot-waypoint-navigation %})
 
 ## Giving the wheel room to lean
 
@@ -96,4 +96,4 @@ This test gave me a way to tell a balanced stop from a slow roll. The next steer
 
 ---
 
-[Part 1]({% post_url 2026-12-28-unijumpingbot-first-roll-and-hop %}) · **Part 2**
+[Part 1]({% post_url 2026-12-28-unijumpingbot-first-roll-and-hop %}) · **Part 2** · [Part 3]({% post_url 2027-01-01-unijumpingbot-tighter-steering %}) · [Part 4]({% post_url 2027-01-01-unijumpingbot-waypoint-navigation %})
