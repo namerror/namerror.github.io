@@ -4,6 +4,9 @@ title: "[Project] 2D SLAM Robot Prototype"
 categories: robotics slam hardware arduino esp32 python c++ 
 date: 2026-06-09
 ---
+
+**Part 1: The prototype** · [Part 2: Wheel odometry]({% post_url 2026-12-29-2d-slam-robot-wheel-odometry %}) · [Part 3: Gyro fusion]({% post_url 2026-12-31-2d-slam-robot-gyro-fusion %}) · [Part 4: Camera-assisted odometry]({% post_url 2027-01-01-2d-slam-robot-camera-odometry %})
+
 ## A Low-Cost 2D SLAM Robot Prototype with Real-Time Mapping and Pose Estimation
 A while ago, I built this prototype with the goal of exploring SLAM (Simultaneous Localization and Mapping) in robotics. It took about a week design and build, and I had a lot of fun doing it.
 
@@ -22,3 +25,7 @@ For anyone interested in the details, check out the github repo where I have doc
 ![Top]({{site.base_url}}/assets/img/2dslam/robot_top.jpg)
 
 ![Action]({{site.base_url}}/assets/img/2dslam/robot_in_action.png)
+
+---
+
+[Next: Wheel odometry]({% post_url 2026-12-29-2d-slam-robot-wheel-odometry %})
